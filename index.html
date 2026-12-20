@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Артур — Python-разработчик | Портфолио</title>
+  <meta name="description" content="Портфолио Python-разработчика: веб-платформа для обучения программированию, SaaS-конструктор телеграм-ботов, телеграм-бот трекер привычек и другие проекты. Открыт для фриланс-заказов." />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#top"><span>Сайт-портфолио</span></a>
+    <nav class="nav">
+      <a href="#projects">Проекты</a>
+      <a href="#skills">Навыки</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <!-- ============ ГЛАВНЫЙ ЭКРАН ============ -->
+  <section class="hero" id="top">
+    <span class="hero-tag">Открыт для фриланс-заказов</span>
+    <h1>Привет! Я Артур — <span class="grad">Python-разработчик</span></h1>
+    <p>
+      Делаю веб-сервисы и телеграм-ботов под ключ: продуманную backend-логику,
+      интеграции, базы данных и деплой. Ниже — мои проекты, которые можно
+      потрогать руками.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projects">Смотреть проекты ↓</a>
+      <a class="btn btn-ghost" href="#contact">Связаться со мной</a>
+    </div>
+  </section>
+
+  <!-- ============ ПРОЕКТЫ ============ -->
+  <section class="section" id="projects">
+    <div class="section-head reveal">
+      <p class="section-kicker">Портфолио</p>
+      <h2>Мои проекты</h2>
+    </div>
+
+    <div class="projects">
+
+      <!-- === Проект 1 (крупный сайт) === -->
+      <article class="project reveal">
+        <div>
+          <h3 class="project-title">
+            <span class="project-icon">🎓</span>
+            КодУчёба — платформа для обучения программированию
+          </h3>
+          <p class="project-desc">
+            Полноценная учебная платформа: преподаватели собирают модули и задачи,
+            ученики решают их прямо в браузере. Код ученика выполняется в изолированной
+            Docker-песочнице без сети и проверяется автотестами. Есть группы с
+            приглашениями, дедлайны с e-mail-напоминаниями, дашборд со статистикой
+            и светлая/тёмная тема.
+          </p>
+          <ul class="project-tags">
+            <li>Python</li><li>Django</li><li>Celery</li><li>PostgreSQL</li>
+            <li>Redis</li><li>Docker</li><li>Caddy</li>
+          </ul>
+          <div class="project-links">
+            <!-- TODO: вставить ссылку на репозиторий КодУчёбы -->
+            <a class="link-gh" href="https://github.com/Demiurge-archmage/koducheba" target="_blank" rel="noopener">GitHub →</a>
+            <!-- TODO: вставить ссылку на живой сайт, если будет -->
+            <a class="link-demo" href="#demo-koducheba">Демо</a>
+          </div>
+        </div>
+        <div class="media" id="demo-koducheba">
+          <!-- TODO: заменить плейсхолдер на видео:
+               <video src="assets/koducheba.mp4" controls muted playsinline></video> -->
+          <div class="media-placeholder">
+            <div class="play">▶</div>
+            <p>Видеообзор проекта —<br />появится здесь</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- === Проект 2 (SaaS-конструктор ботов) === -->
+      <article class="project reveal">
+        <div>
+          <h3 class="project-title">
+            <span class="project-icon">🧩</span>
+            BotCraft — SaaS-конструктор телеграм-ботов
+          </h3>
+          <p class="project-desc">
+            Платформа для сборки телеграм-ботов без кода: визуальный конструктор
+            блоков с inline-кнопками, сценарии с переходами, переменные в ответах,
+            фото и задержки. Рантайм на aiogram автоматически запускает активных
+            ботов и рассылает сообщения подписчикам. Монетизация через тарифы
+            с лимитами (бесплатный / Старт / Про) и историей платежей.
+          </p>
+          <ul class="project-tags">
+            <li>Python</li><li>Django 6</li><li>aiogram 3</li>
+            <li>PostgreSQL</li><li>asyncio</li><li>Docker</li>
+          </ul>
+          <div class="project-links">
+            <!-- TODO: вставить ссылку на репозиторий BotCraft после загрузки на GitHub -->
+            <a class="link-gh" href="https://github.com/Demiurge-archmage/botcraft" target="_blank" rel="noopener">GitHub →</a>
+            <!-- TODO: вставить ссылку на живой сайт, если будет -->
+            <a class="link-demo" href="#demo-botcraft">Демо</a>
+          </div>
+        </div>
+        <div class="media" id="demo-botcraft">
+          <!-- TODO: записать скринкаст работы конструктора и вставить:
+               <video src="assets/botcraft.mp4" controls muted playsinline></video> -->
+          <div class="media-placeholder">
+            <div class="play">▶</div>
+            <p>Скринкаст конструктора —<br />появится здесь</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- === Проект 3 (телеграм-бот) === -->
+      <article class="project reveal">
+        <div>
+          <h3 class="project-title">
+            <span class="project-icon">🤖</span>
+            Телеграм-бот — трекер привычек
+          </h3>
+          <p class="project-desc">
+            Бот для ежедневного отслеживания привычек с умными напоминаниями
+            по расписанию (APScheduler) и построением графиков прогресса
+            (matplotlib). Данные хранятся в SQLite, уведомления не пропускаются
+            благодаря фоновому планировщику.
+          </p>
+          <ul class="project-tags">
+            <li>Python</li><li>aiogram 3</li><li>APScheduler</li>
+            <li>SQLite</li><li>matplotlib</li>
+          </ul>
+          <div class="project-links">
+            <!-- TODO: если репозиторий публичный — актуальная ссылка -->
+            <a class="link-gh" href="https://github.com/Demiurge-archmage/bot-habit-tracker" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+        <div class="media">
+          <!-- TODO: записать скринкаст работы бота и вставить:
+               <video src="assets/telegram-bot.mp4" controls muted playsinline></video> -->
+          <div class="media-placeholder">
+            <div class="play">▶</div>
+            <p>Скринкаст бота —<br />появится здесь</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ НАВЫКИ ============ -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <p class="section-kicker">Стек</p>
+      <h2>Чем я работаю</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill reveal" style="--d: 0s">
+        <h3>Backend</h3>
+        <p>Python, Django, REST API, Celery, асинхронность (asyncio, aiogram)</p>
+      </div>
+      <div class="skill reveal" style="--d: 0.08s">
+        <h3>Базы данных</h3>
+        <p>PostgreSQL, SQLite, Redis — проектирование схем и оптимизация запросов</p>
+      </div>
+      <div class="skill reveal" style="--d: 0.16s">
+        <h3>Инфраструктура</h3>
+        <p>Docker, Docker Compose, Caddy, деплой на собственный сервер</p>
+      </div>
+      <div class="skill reveal" style="--d: 0.24s">
+        <h3>Интеграции</h3>
+        <p>Telegram Bot API, платёжные шлюзы и подписки, SMTP-рассылки, изолированный запуск чужого кода</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ КОНТАКТЫ ============ -->
+  <footer class="footer" id="contact">
+    <h2 class="reveal">Есть задача? Давайте обсудим</h2>
+    <p class="reveal">
+      Пишите — оценю сроки и стоимость, предложу варианты реализации.
+      Работаю по договорённости, сдаю работу с документацией и инструкцией по запуску.
+    </p>
+    <div class="footer-contacts reveal">
+      <!-- TODO: заменить на свои контакты -->
+      <a class="btn btn-primary" href="https://t.me/ВАШ_ТЕЛЕГРАМ" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn btn-ghost" href="mailto:arturkheladze@gmail.">Email</a>
+      <a class="btn btn-ghost" href="https://github.com/Demiurge-archmage" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="copy">© 2026 · Собрано вручную на HTML/CSS/JS</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
